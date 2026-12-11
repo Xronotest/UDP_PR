@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "discover-client": {
+      "commandName": "Project",
+      "commandLineArgs": "discover-client"
+    },
+    "presence anna": {
+      "commandName": "Project",
+      "commandLineArgs": "presence-client 26.34.125.244 anna"
+    },
+    "presence boris": {
+      "commandName": "Project",
+      "commandLineArgs": "presence-client 26.34.125.244 boris"
+    }
+  }
+}
